@@ -1,0 +1,1001 @@
+customer_id,age,gender,tenure,monthly_charges,total_charges,contract_type,payment_method,churn
+1,56,Male,40,102.79,4111.6,Two year,Credit card,No
+2,69,Male,45,98.77,4444.65,One year,Mailed check,Yes
+3,46,Male,62,82.44,5111.28,One year,Mailed check,No
+4,32,Female,58,69.45,4028.1,Two year,Mailed check,Yes
+5,60,Male,67,117.96,7903.32,Two year,Mailed check,No
+6,25,Male,56,34.5,1932,Month-to-month,Electronic check,No
+7,38,Male,40,92.52,3700.8,Month-to-month,Electronic check,No
+8,56,Female,40,39.12,1564.8,One year,Credit card,Yes
+9,36,Female,33,53.83,1776.39,Two year,Bank transfer,No
+10,40,Male,6,50.87,305.22,Two year,Mailed check,No
+11,28,Male,19,114.7,2179.3,Two year,Credit card,No
+12,28,Male,40,116.74,4669.6,One year,Electronic check,No
+13,41,Male,59,38.3,2259.7,Two year,Electronic check,No
+14,53,Female,59,22.2,1309.8,Two year,Bank transfer,No
+15,57,Female,48,92,4416,One year,Bank transfer,Yes
+16,41,Female,41,61.8,2533.8,Month-to-month,Bank transfer,Yes
+17,20,Female,13,28.88,375.44,Month-to-month,Credit card,No
+18,39,Male,45,88.38,3977.1,One year,Electronic check,No
+19,19,Male,53,74.51,3949.03,Two year,Electronic check,Yes
+20,41,Male,42,118.05,4958.1,One year,Bank transfer,Yes
+21,61,Female,63,42.74,2692.62,Month-to-month,Mailed check,Yes
+22,47,Male,27,60.4,1630.8,Month-to-month,Bank transfer,No
+23,55,Female,38,74.25,2821.5,One year,Credit card,No
+24,19,Female,60,99.17,5950.2,One year,Bank transfer,No
+25,38,Male,7,74.88,524.16,Month-to-month,Bank transfer,No
+26,50,Male,5,81.29,406.45,One year,Credit card,No
+27,29,Male,45,42.61,1917.45,Month-to-month,Bank transfer,Yes
+28,39,Female,58,104.69,6072.02,One year,Electronic check,Yes
+29,61,Male,31,62.86,1948.66,One year,Mailed check,Yes
+30,42,Female,23,34.1,784.3,One year,Bank transfer,No
+31,66,Male,42,86.42,3629.64,Month-to-month,Credit card,No
+32,44,Female,10,41.61,416.1,One year,Mailed check,Yes
+33,59,Female,32,29.76,952.32,Month-to-month,Credit card,No
+34,45,Male,53,106.2,5628.6,Month-to-month,Mailed check,No
+35,33,Female,30,66.02,1980.6,One year,Mailed check,No
+36,32,Female,39,94.93,3702.27,One year,Bank transfer,Yes
+37,64,Male,31,49.06,1520.86,Month-to-month,Electronic check,No
+38,68,Female,2,98.7,197.4,Month-to-month,Bank transfer,No
+39,61,Male,12,31.19,374.28,Two year,Credit card,Yes
+40,69,Female,39,55.6,2168.4,Month-to-month,Credit card,No
+41,20,Male,66,117.81,7775.46,Two year,Mailed check,Yes
+42,54,Male,13,99.4,1292.2,Two year,Mailed check,No
+43,68,Female,46,69.73,3207.58,Two year,Electronic check,No
+44,24,Female,27,53.98,1457.46,One year,Bank transfer,No
+45,38,Female,17,107.21,1822.57,One year,Credit card,No
+46,26,Female,60,74.48,4468.8,Month-to-month,Mailed check,No
+47,56,Female,64,95.84,6133.76,Two year,Electronic check,No
+48,35,Male,35,95.41,3339.35,One year,Credit card,No
+49,21,Female,70,21.79,1525.3,One year,Mailed check,No
+50,42,Male,30,32.63,978.9,One year,Credit card,No
+51,31,Male,71,85.96,6103.16,One year,Electronic check,No
+52,67,Female,63,36.16,2278.08,One year,Electronic check,No
+53,26,Male,28,45.55,1275.4,Two year,Credit card,No
+54,43,Male,60,114.66,6879.6,Two year,Bank transfer,No
+55,19,Male,37,76.02,2812.74,Two year,Credit card,No
+56,37,Male,22,95.07,2091.54,Two year,Mailed check,No
+57,45,Female,68,75.8,5154.4,Month-to-month,Bank transfer,No
+58,64,Male,20,75.25,1505,Two year,Mailed check,No
+59,24,Female,68,29.42,2000.56,One year,Credit card,No
+60,61,Female,64,54.37,3479.68,Two year,Bank transfer,No
+61,25,Male,17,48.24,820.08,Month-to-month,Mailed check,No
+62,64,Female,12,59.07,708.84,One year,Credit card,No
+63,52,Female,22,99.83,2196.26,Two year,Credit card,No
+64,31,Female,17,57.19,972.23,Two year,Bank transfer,No
+65,34,Male,10,65.17,651.7,Two year,Credit card,No
+66,53,Female,65,59.74,3883.1,One year,Electronic check,No
+67,67,Female,22,29.34,645.48,One year,Mailed check,Yes
+68,57,Female,50,64.11,3205.5,Month-to-month,Mailed check,Yes
+69,21,Male,14,39.56,553.84,One year,Credit card,Yes
+70,19,Female,64,38.67,2474.88,One year,Credit card,No
+71,23,Male,47,29.4,1381.8,Two year,Electronic check,Yes
+72,59,Male,29,55.67,1614.43,One year,Bank transfer,Yes
+73,21,Male,36,95.75,3447,Two year,Credit card,No
+74,46,Male,52,47.64,2477.28,Two year,Credit card,No
+75,35,Male,7,51.23,358.61,One year,Credit card,No
+76,43,Male,29,84.27,2443.83,Month-to-month,Credit card,No
+77,61,Female,11,39.58,435.38,Month-to-month,Mailed check,Yes
+78,51,Male,33,109.7,3620.1,One year,Credit card,No
+79,27,Female,6,72.02,432.12,Month-to-month,Mailed check,No
+80,53,Female,32,64.76,2072.32,Two year,Credit card,No
+81,31,Male,51,75.78,3864.78,Two year,Bank transfer,No
+82,48,Female,58,36.6,2122.8,One year,Electronic check,No
+83,65,Female,26,81.35,2115.1,Month-to-month,Bank transfer,No
+84,32,Female,46,56.31,2590.26,Month-to-month,Credit card,No
+85,25,Female,29,109.72,3181.88,Two year,Credit card,Yes
+86,31,Male,4,36.89,147.56,One year,Credit card,Yes
+87,40,Female,13,70.71,919.23,Month-to-month,Bank transfer,Yes
+88,57,Male,39,79.81,3112.59,One year,Credit card,Yes
+89,38,Female,15,23.34,350.1,Month-to-month,Bank transfer,No
+90,33,Female,29,56.37,1634.73,Two year,Mailed check,Yes
+91,62,Male,29,93.26,2704.54,Two year,Electronic check,No
+92,35,Female,32,102.04,3265.28,One year,Electronic check,Yes
+93,64,Female,2,51.32,102.64,Two year,Bank transfer,Yes
+94,41,Female,47,99.86,4693.42,Month-to-month,Mailed check,No
+95,43,Male,22,116.78,2569.16,Two year,Bank transfer,Yes
+96,42,Female,27,105.69,2853.63,One year,Mailed check,No
+97,62,Male,67,31.76,2127.92,One year,Credit card,No
+98,58,Female,56,93.97,5262.32,One year,Mailed check,Yes
+99,46,Male,21,51.97,1091.37,Month-to-month,Mailed check,Yes
+100,32,Male,47,118.84,5585.48,Month-to-month,Mailed check,No
+101,62,Female,59,68.54,4043.86,Month-to-month,Electronic check,Yes
+102,18,Female,6,32.24,193.44,Month-to-month,Mailed check,Yes
+103,42,Male,19,92.52,1757.88,Month-to-month,Credit card,Yes
+104,24,Male,57,52.3,2981.1,Two year,Credit card,Yes
+105,26,Female,69,119.71,8259.99,Month-to-month,Credit card,No
+106,41,Male,3,117.98,353.94,Month-to-month,Mailed check,No
+107,18,Female,1,85.61,85.61,Two year,Bank transfer,No
+108,61,Female,58,32.98,1912.84,Month-to-month,Bank transfer,Yes
+109,25,Female,38,88.69,3370.22,One year,Credit card,Yes
+110,41,Female,15,29.3,439.5,Month-to-month,Electronic check,No
+111,28,Male,34,22.94,779.96,Month-to-month,Bank transfer,No
+112,68,Female,61,102.3,6240.3,One year,Mailed check,No
+113,34,Male,35,40.98,1434.3,One year,Bank transfer,No
+114,25,Female,64,57.9,3705.6,One year,Credit card,No
+115,52,Male,25,117.35,2933.75,One year,Electronic check,No
+116,52,Female,24,53.68,1288.32,Month-to-month,Bank transfer,No
+117,50,Male,12,49.65,595.8,One year,Bank transfer,No
+118,22,Male,18,111.82,2012.76,One year,Credit card,No
+119,59,Female,15,31.07,466.05,Two year,Electronic check,Yes
+120,56,Female,27,95.96,2590.92,One year,Electronic check,No
+121,58,Female,60,118.81,7128.6,One year,Credit card,No
+122,45,Female,46,110.13,5065.98,Two year,Mailed check,No
+123,24,Male,17,85.17,1447.89,Two year,Bank transfer,No
+124,26,Female,53,51.41,2724.73,Month-to-month,Mailed check,No
+125,25,Male,8,45.43,363.44,Two year,Bank transfer,Yes
+126,29,Male,27,101.93,2752.11,Month-to-month,Bank transfer,No
+127,51,Female,46,107.98,4967.08,Two year,Mailed check,No
+128,50,Male,50,72.54,3627,Two year,Credit card,No
+129,65,Male,71,44.43,3154.53,Month-to-month,Credit card,No
+130,40,Male,3,31.29,93.87,Two year,Bank transfer,No
+131,41,Male,64,28.72,1838.08,Month-to-month,Credit card,No
+132,54,Female,44,91.91,4044.04,Two year,Bank transfer,No
+133,52,Female,53,62.01,3286.53,One year,Credit card,No
+134,61,Female,24,110.54,2652.96,Two year,Bank transfer,No
+135,57,Female,60,93.97,5638.2,Month-to-month,Credit card,No
+136,39,Male,3,39.13,117.39,Two year,Electronic check,Yes
+137,44,Male,20,81.38,1627.6,Month-to-month,Mailed check,No
+138,52,Female,46,63.55,2923.3,Month-to-month,Electronic check,Yes
+139,18,Female,15,77.72,1165.8,One year,Mailed check,No
+140,52,Female,25,93.81,2345.25,One year,Mailed check,No
+141,54,Male,71,100.62,7144.02,Month-to-month,Bank transfer,No
+142,64,Female,17,104.37,1774.29,Two year,Mailed check,No
+143,31,Female,9,45.4,408.6,Month-to-month,Electronic check,Yes
+144,20,Female,38,23.11,878.18,Month-to-month,Electronic check,Yes
+145,18,Male,48,93.93,4508.64,Two year,Credit card,No
+146,22,Male,60,30.63,1837.8,Two year,Electronic check,No
+147,43,Male,63,51.49,3243.87,Two year,Credit card,No
+148,31,Male,2,20.38,40.76,Two year,Mailed check,Yes
+149,56,Male,11,88.17,969.87,Month-to-month,Electronic check,Yes
+150,44,Male,64,36.71,2349.44,Month-to-month,Mailed check,Yes
+151,26,Male,21,85.53,1796.13,One year,Electronic check,Yes
+152,32,Male,18,119.17,2145.06,Month-to-month,Electronic check,No
+153,32,Female,64,27.27,1745.28,Two year,Credit card,No
+154,43,Female,38,27.71,1052.98,One year,Mailed check,No
+155,59,Male,32,54.04,1729.28,Two year,Electronic check,No
+156,30,Male,11,106.64,1173.04,Month-to-month,Bank transfer,Yes
+157,68,Female,45,41.55,1869.75,One year,Mailed check,No
+158,49,Male,33,56.04,1849.32,Two year,Mailed check,Yes
+159,56,Male,41,26.85,1100.85,One year,Mailed check,Yes
+160,66,Male,8,96.32,770.56,One year,Credit card,No
+161,69,Female,11,60.83,669.13,Month-to-month,Bank transfer,Yes
+162,49,Female,51,95.92,4891.92,Two year,Mailed check,Yes
+163,21,Female,41,110.36,4524.76,One year,Electronic check,No
+164,47,Female,17,43.28,735.76,One year,Electronic check,No
+165,54,Female,46,100.74,4634.04,Two year,Credit card,No
+166,40,Male,32,25.91,829.12,One year,Electronic check,Yes
+167,56,Female,54,109.88,5933.52,One year,Mailed check,Yes
+168,62,Male,20,85.08,1701.6,One year,Electronic check,No
+169,32,Male,33,107.42,3544.86,Two year,Mailed check,Yes
+170,60,Female,40,20.02,800.8,Two year,Electronic check,No
+171,46,Female,32,36.91,1181.12,Two year,Bank transfer,Yes
+172,53,Male,2,58.98,117.96,Two year,Credit card,No
+173,30,Male,33,57.95,1912.35,Month-to-month,Credit card,Yes
+174,49,Male,30,42.67,1280.1,One year,Bank transfer,No
+175,24,Female,33,58.16,1919.28,Two year,Bank transfer,No
+176,68,Female,26,32.88,854.88,One year,Credit card,No
+177,39,Female,22,61.28,1348.16,One year,Bank transfer,Yes
+178,45,Female,66,100.24,6615.84,Month-to-month,Mailed check,No
+179,19,Female,38,67.91,2580.58,Two year,Electronic check,No
+180,59,Male,46,21.8,1002.8,Two year,Credit card,No
+181,62,Female,15,62.14,932.1,One year,Bank transfer,No
+182,23,Male,44,22.72,999.68,Two year,Mailed check,Yes
+183,45,Male,49,116.62,5714.38,One year,Credit card,Yes
+184,45,Male,61,32.75,1997.75,One year,Bank transfer,No
+185,61,Female,67,90.77,6081.59,Month-to-month,Credit card,Yes
+186,61,Female,6,117.28,703.68,Month-to-month,Bank transfer,No
+187,37,Female,9,102.6,923.4,Month-to-month,Credit card,No
+188,47,Male,6,89.93,539.58,One year,Mailed check,No
+189,28,Male,32,103.95,3326.4,Two year,Mailed check,No
+190,45,Male,41,118.18,4845.38,Month-to-month,Electronic check,No
+191,42,Male,8,82.13,657.04,Two year,Credit card,Yes
+192,56,Male,50,75.92,3796,Month-to-month,Electronic check,Yes
+193,50,Male,62,82.82,5134.84,Month-to-month,Credit card,No
+194,18,Female,62,73.27,4542.74,One year,Bank transfer,Yes
+195,44,Female,7,83.51,584.57,Month-to-month,Bank transfer,Yes
+196,69,Female,4,64.98,259.92,Month-to-month,Electronic check,No
+197,30,Female,6,41.84,251.04,One year,Credit card,No
+198,58,Male,58,32.02,1857.16,Two year,Electronic check,No
+199,20,Male,22,26.83,590.26,Month-to-month,Mailed check,Yes
+200,56,Female,26,46.33,1204.58,One year,Electronic check,Yes
+201,23,Male,3,24.61,73.83,Month-to-month,Electronic check,Yes
+202,25,Female,41,76.72,3145.52,One year,Bank transfer,No
+203,44,Female,60,48.38,2902.8,Two year,Electronic check,No
+204,26,Female,14,102.45,1434.3,Two year,Credit card,No
+205,54,Male,12,27.42,329.04,One year,Bank transfer,No
+206,50,Female,12,42.64,511.68,One year,Electronic check,No
+207,68,Female,13,93.02,1209.26,One year,Mailed check,No
+208,59,Female,25,79.88,1997,Two year,Electronic check,No
+209,61,Male,45,26.45,1190.25,Month-to-month,Electronic check,No
+210,41,Male,19,107.72,2046.68,Two year,Electronic check,No
+211,32,Female,55,107.73,5925.15,One year,Bank transfer,No
+212,49,Male,45,53.04,2386.8,One year,Credit card,No
+213,49,Male,8,54.04,432.32,Two year,Mailed check,No
+214,41,Male,53,118.9,6301.7,One year,Electronic check,No
+215,58,Male,55,82.62,4544.1,Two year,Credit card,No
+216,69,Male,32,73.13,2340.16,One year,Credit card,No
+217,66,Male,51,103.82,5294.82,Month-to-month,Bank transfer,Yes
+218,66,Male,44,48.53,2135.32,Month-to-month,Mailed check,Yes
+219,69,Male,70,62.92,4404.4,One year,Bank transfer,No
+220,29,Male,18,46.78,842.04,Two year,Credit card,No
+221,56,Male,22,98.92,2176.24,Month-to-month,Credit card,Yes
+222,19,Female,37,77.33,2861.21,Two year,Credit card,No
+223,20,Female,56,85.88,4809.28,One year,Bank transfer,Yes
+224,66,Male,59,45.23,2668.57,Two year,Mailed check,Yes
+225,54,Female,3,42.02,126.06,Month-to-month,Electronic check,No
+226,66,Female,28,68.84,1927.52,Two year,Bank transfer,Yes
+227,34,Male,35,93.76,3281.6,Two year,Credit card,Yes
+228,66,Male,61,72.52,4423.72,One year,Bank transfer,No
+229,19,Male,54,23.26,1256.04,One year,Credit card,No
+230,19,Female,63,106.86,6732.18,One year,Electronic check,No
+231,45,Female,7,26.47,185.29,Month-to-month,Electronic check,No
+232,40,Male,49,115.58,5663.42,Month-to-month,Mailed check,No
+233,54,Male,31,22.51,697.81,One year,Credit card,Yes
+234,49,Male,58,89.45,5188.1,One year,Mailed check,No
+235,50,Female,61,28.22,1721.42,Month-to-month,Mailed check,Yes
+236,18,Female,24,111.07,2665.68,Month-to-month,Electronic check,No
+237,36,Female,20,66.44,1328.8,Month-to-month,Bank transfer,No
+238,19,Female,37,33.75,1248.75,Month-to-month,Bank transfer,No
+239,61,Male,4,54.08,216.32,One year,Mailed check,Yes
+240,43,Male,20,36.48,729.6,Month-to-month,Electronic check,No
+241,49,Male,60,37.06,2223.6,One year,Credit card,Yes
+242,23,Male,24,114.81,2755.44,Two year,Bank transfer,Yes
+243,49,Female,50,64.52,3226,Two year,Mailed check,No
+244,21,Female,49,98.88,4845.12,Month-to-month,Bank transfer,Yes
+245,28,Male,51,83.96,4281.96,Two year,Bank transfer,No
+246,34,Male,36,87.64,3155.04,Two year,Credit card,Yes
+247,55,Female,66,33.17,2189.22,Two year,Electronic check,No
+248,41,Male,34,43.42,1476.28,Month-to-month,Credit card,No
+249,22,Female,36,98.68,3552.48,Month-to-month,Electronic check,No
+250,69,Male,6,117.08,702.48,Two year,Bank transfer,No
+251,51,Male,39,46.27,1804.53,One year,Mailed check,No
+252,23,Male,42,47.16,1980.72,Two year,Credit card,No
+253,39,Male,58,67.29,3902.82,Month-to-month,Electronic check,No
+254,28,Male,12,118.38,1420.56,Month-to-month,Bank transfer,No
+255,65,Male,3,46.9,140.7,Month-to-month,Electronic check,No
+256,33,Male,18,60.7,1092.6,Two year,Electronic check,No
+257,50,Female,40,109.15,4366,One year,Electronic check,No
+258,26,Female,21,20.29,426.09,Month-to-month,Bank transfer,No
+259,23,Female,15,23.98,359.7,Month-to-month,Mailed check,No
+260,33,Female,26,80.41,2090.66,Two year,Mailed check,No
+261,46,Female,8,110.74,885.92,One year,Mailed check,Yes
+262,20,Male,42,43.89,1843.38,Two year,Electronic check,Yes
+263,37,Male,44,66.96,2946.24,Month-to-month,Bank transfer,No
+264,53,Female,14,65.05,910.7,One year,Electronic check,Yes
+265,36,Male,2,67.3,134.6,One year,Mailed check,No
+266,43,Female,37,82.25,3043.25,Month-to-month,Mailed check,No
+267,20,Female,69,66.97,4620.93,One year,Bank transfer,No
+268,36,Male,38,64.75,2460.5,One year,Electronic check,Yes
+269,37,Male,41,67.43,2764.63,Two year,Credit card,Yes
+270,49,Male,62,79.09,4903.58,Month-to-month,Credit card,No
+271,24,Female,60,73.7,4422,Month-to-month,Mailed check,No
+272,69,Male,14,105.41,1475.74,Month-to-month,Bank transfer,No
+273,58,Female,2,24.95,49.9,Month-to-month,Electronic check,No
+274,50,Female,70,103.33,7233.1,Month-to-month,Electronic check,No
+275,57,Female,17,104.39,1774.63,One year,Mailed check,No
+276,56,Male,28,48.49,1357.72,Two year,Mailed check,No
+277,35,Male,66,66.29,4375.14,Month-to-month,Electronic check,Yes
+278,57,Female,35,63.85,2234.75,Two year,Electronic check,No
+279,18,Male,5,41.85,209.25,Two year,Mailed check,No
+280,28,Male,65,59.68,3879.2,One year,Electronic check,No
+281,45,Male,40,24.44,977.6,Month-to-month,Credit card,Yes
+282,42,Female,56,47.78,2675.68,One year,Mailed check,No
+283,67,Female,36,101.67,3660.12,Month-to-month,Electronic check,No
+284,40,Male,45,48.46,2180.7,One year,Mailed check,No
+285,48,Female,23,101.82,2341.86,Two year,Bank transfer,Yes
+286,47,Male,47,73.16,3438.52,Month-to-month,Mailed check,No
+287,59,Male,31,107.99,3347.69,Two year,Mailed check,No
+288,52,Male,11,77.48,852.28,Two year,Bank transfer,No
+289,24,Male,10,22.97,229.7,One year,Credit card,No
+290,33,Female,67,87.54,5865.18,Month-to-month,Electronic check,No
+291,43,Female,14,24.49,342.86,Two year,Bank transfer,No
+292,65,Female,10,65.06,650.6,One year,Mailed check,No
+293,69,Male,1,112.94,112.94,Month-to-month,Electronic check,No
+294,66,Male,5,36.52,182.6,Month-to-month,Bank transfer,Yes
+295,19,Male,20,58.99,1179.8,Two year,Electronic check,No
+296,18,Female,8,92.99,743.92,Month-to-month,Electronic check,Yes
+297,65,Male,43,108.23,4653.89,Two year,Bank transfer,No
+298,29,Female,1,87.09,87.09,Month-to-month,Electronic check,Yes
+299,22,Female,57,45.82,2611.74,One year,Credit card,Yes
+300,54,Female,64,87.46,5597.44,Two year,Bank transfer,No
+301,49,Female,28,49.67,1390.76,Two year,Credit card,Yes
+302,26,Female,37,91.84,3398.08,Month-to-month,Mailed check,No
+303,58,Female,47,115.4,5423.8,Month-to-month,Electronic check,Yes
+304,52,Male,37,92.14,3409.18,Two year,Mailed check,No
+305,36,Male,49,106.29,5208.21,Month-to-month,Mailed check,No
+306,65,Female,44,20.21,889.24,One year,Electronic check,No
+307,33,Female,56,91.76,5138.56,Month-to-month,Bank transfer,No
+308,20,Male,28,102.96,2882.88,One year,Electronic check,Yes
+309,37,Female,6,24.06,144.36,One year,Mailed check,No
+310,41,Female,61,107.16,6536.76,One year,Mailed check,Yes
+311,50,Male,20,45.67,913.4,One year,Bank transfer,No
+312,41,Female,2,86.53,173.06,One year,Electronic check,No
+313,69,Female,37,100.04,3701.48,Month-to-month,Mailed check,No
+314,28,Female,20,86.27,1725.4,One year,Credit card,Yes
+315,66,Male,26,29.23,759.98,Month-to-month,Mailed check,No
+316,25,Male,29,79.63,2309.27,One year,Mailed check,Yes
+317,53,Male,1,74.96,74.96,Two year,Bank transfer,No
+318,55,Female,35,110.03,3851.05,One year,Credit card,No
+319,57,Female,70,60.42,4229.4,Two year,Mailed check,No
+320,37,Male,59,52.11,3074.49,One year,Mailed check,Yes
+321,52,Female,69,94.99,6554.31,One year,Credit card,Yes
+322,65,Female,33,61.27,2021.91,One year,Electronic check,No
+323,42,Female,51,84.61,4315.11,Two year,Electronic check,Yes
+324,52,Female,12,84.65,1015.8,Two year,Mailed check,Yes
+325,42,Female,20,108.8,2176,One year,Mailed check,No
+326,46,Male,53,79.87,4233.11,Month-to-month,Electronic check,Yes
+327,35,Female,43,70.22,3019.46,One year,Bank transfer,Yes
+328,63,Male,50,33.89,1694.5,Two year,Credit card,No
+329,35,Female,29,31.57,915.53,One year,Credit card,No
+330,19,Male,57,35.43,2019.51,Two year,Bank transfer,Yes
+331,52,Female,39,37.18,1450.02,Two year,Bank transfer,Yes
+332,33,Male,56,83.79,4692.24,Two year,Bank transfer,No
+333,58,Female,43,94.1,4046.3,One year,Bank transfer,Yes
+334,53,Male,50,73,3650,Two year,Bank transfer,No
+335,50,Female,23,102.9,2366.7,Two year,Bank transfer,Yes
+336,21,Male,44,119.13,5241.72,One year,Credit card,No
+337,50,Female,38,102,3876,Two year,Bank transfer,No
+338,31,Male,23,89.49,2058.27,One year,Electronic check,No
+339,38,Male,45,73.25,3296.25,Two year,Bank transfer,No
+340,65,Female,52,64.89,3374.28,Month-to-month,Bank transfer,No
+341,37,Female,50,28.44,1422,Month-to-month,Credit card,Yes
+342,25,Male,8,59.94,479.52,Two year,Credit card,Yes
+343,24,Female,1,111.01,111.01,Month-to-month,Bank transfer,No
+344,20,Male,8,100.8,806.4,One year,Credit card,Yes
+345,34,Male,29,41.61,1206.69,Month-to-month,Mailed check,Yes
+346,50,Male,5,66.66,333.3,Two year,Credit card,No
+347,65,Female,47,101.67,4778.49,Two year,Credit card,No
+348,29,Male,34,26.74,909.16,One year,Credit card,No
+349,68,Male,65,58.74,3818.1,Two year,Credit card,No
+350,39,Female,55,105.18,5784.9,One year,Electronic check,No
+351,39,Female,43,60.39,2596.77,Month-to-month,Electronic check,Yes
+352,63,Female,30,27.76,832.8,Month-to-month,Electronic check,No
+353,47,Female,17,74.25,1262.25,One year,Bank transfer,Yes
+354,55,Male,26,106.17,2760.42,One year,Bank transfer,No
+355,55,Male,8,79.03,632.24,Two year,Mailed check,No
+356,62,Male,47,42.63,2003.61,Month-to-month,Electronic check,No
+357,68,Male,46,58.42,2687.32,One year,Bank transfer,No
+358,25,Female,68,65.01,4420.68,Month-to-month,Credit card,Yes
+359,44,Male,33,77.93,2571.69,One year,Credit card,No
+360,44,Male,1,95.94,95.94,Month-to-month,Electronic check,No
+361,51,Female,19,29.89,567.91,Two year,Mailed check,No
+362,38,Male,31,108.97,3378.07,Month-to-month,Mailed check,No
+363,47,Male,14,21.23,297.22,Month-to-month,Credit card,No
+364,50,Male,53,57.01,3021.53,Month-to-month,Mailed check,Yes
+365,45,Male,48,22.74,1091.52,Month-to-month,Electronic check,Yes
+366,64,Male,69,59.3,4091.7,Month-to-month,Credit card,No
+367,50,Male,62,72.58,4499.96,Two year,Bank transfer,No
+368,22,Female,66,71.17,4697.22,One year,Bank transfer,No
+369,65,Female,64,36.56,2339.84,Month-to-month,Mailed check,No
+370,36,Male,70,84.57,5919.9,Two year,Credit card,No
+371,21,Male,63,24.48,1542.24,Month-to-month,Credit card,No
+372,52,Female,33,96.19,3174.27,Month-to-month,Bank transfer,No
+373,66,Male,41,114.66,4701.06,One year,Credit card,Yes
+374,34,Male,48,53.98,2591.04,Month-to-month,Credit card,No
+375,61,Male,13,71.72,932.36,Two year,Credit card,Yes
+376,45,Female,31,57.89,1794.59,Two year,Mailed check,Yes
+377,47,Male,68,20.67,1405.56,One year,Credit card,No
+378,46,Female,4,58.59,234.36,Month-to-month,Electronic check,No
+379,63,Male,19,99.17,1884.23,Two year,Mailed check,Yes
+380,23,Female,70,79.6,5572,Month-to-month,Credit card,Yes
+381,52,Female,13,30.13,391.69,Month-to-month,Credit card,Yes
+382,58,Male,23,104.71,2408.33,Month-to-month,Electronic check,No
+383,54,Female,1,73.11,73.11,One year,Mailed check,Yes
+384,41,Male,54,104.17,5625.18,Month-to-month,Bank transfer,Yes
+385,46,Female,71,78.02,5539.42,Two year,Bank transfer,No
+386,66,Male,15,75.97,1139.55,Month-to-month,Mailed check,No
+387,63,Male,65,30.53,1984.45,Two year,Credit card,No
+388,48,Female,71,36.74,2608.54,Month-to-month,Credit card,Yes
+389,52,Male,15,117.2,1758,Two year,Bank transfer,No
+390,50,Male,21,42.85,899.85,Two year,Bank transfer,No
+391,69,Female,19,117.75,2237.25,Month-to-month,Bank transfer,No
+392,38,Male,60,73.19,4391.4,Month-to-month,Electronic check,No
+393,49,Male,33,33.58,1108.14,Two year,Bank transfer,No
+394,40,Female,49,29.93,1466.57,One year,Electronic check,Yes
+395,50,Female,35,40.89,1431.15,Month-to-month,Mailed check,No
+396,20,Male,44,112.56,4952.64,One year,Credit card,No
+397,35,Male,11,61.42,675.62,Month-to-month,Bank transfer,No
+398,42,Female,66,59.54,3929.64,Month-to-month,Credit card,Yes
+399,59,Female,46,51.32,2360.72,Month-to-month,Credit card,Yes
+400,48,Male,9,34.71,312.39,Month-to-month,Bank transfer,No
+401,20,Female,3,68.79,206.37,One year,Bank transfer,Yes
+402,57,Male,26,33,858,Month-to-month,Mailed check,Yes
+403,63,Male,48,103.55,4970.4,Two year,Electronic check,No
+404,41,Male,66,57.04,3764.64,Two year,Electronic check,No
+405,67,Male,70,57.48,4023.6,One year,Credit card,No
+406,49,Male,28,67.4,1887.2,Month-to-month,Bank transfer,No
+407,64,Female,26,64.41,1674.66,Two year,Mailed check,No
+408,39,Female,25,119.49,2987.25,One year,Mailed check,Yes
+409,40,Female,12,74.54,894.48,Month-to-month,Mailed check,Yes
+410,19,Female,5,28.82,144.1,Two year,Mailed check,No
+411,44,Male,48,80.69,3873.12,Two year,Mailed check,No
+412,59,Male,37,35.16,1300.92,One year,Electronic check,No
+413,19,Male,44,23.09,1015.96,Month-to-month,Electronic check,Yes
+414,43,Male,15,117.07,1756.05,Month-to-month,Electronic check,No
+415,34,Female,43,97.35,4186.05,Two year,Bank transfer,No
+416,57,Male,48,118.01,5664.48,Two year,Credit card,No
+417,50,Male,70,67.79,4745.3,Two year,Mailed check,No
+418,26,Female,46,73.23,3368.58,Month-to-month,Bank transfer,No
+419,60,Female,43,36.83,1583.69,One year,Mailed check,No
+420,65,Female,21,44.69,938.49,One year,Electronic check,No
+421,56,Female,23,103.85,2388.55,Month-to-month,Bank transfer,Yes
+422,46,Male,47,55.62,2614.14,One year,Electronic check,No
+423,59,Male,15,102.68,1540.2,Two year,Mailed check,No
+424,43,Female,25,90.9,2272.5,One year,Mailed check,Yes
+425,52,Male,36,37.72,1357.92,One year,Credit card,No
+426,67,Male,51,70.74,3607.74,One year,Mailed check,No
+427,42,Male,15,87.74,1316.1,Two year,Electronic check,Yes
+428,41,Female,68,43.5,2958,Month-to-month,Mailed check,No
+429,30,Male,21,103.07,2164.47,Two year,Credit card,Yes
+430,24,Female,13,74.48,968.24,Month-to-month,Credit card,No
+431,53,Male,19,36.52,693.88,Month-to-month,Electronic check,No
+432,62,Male,34,78.3,2662.2,Month-to-month,Bank transfer,No
+433,37,Male,68,119.97,8157.96,One year,Mailed check,No
+434,18,Female,52,35.05,1822.6,One year,Credit card,No
+435,25,Male,27,101.68,2745.36,Month-to-month,Mailed check,No
+436,63,Female,29,40.73,1181.17,Month-to-month,Mailed check,Yes
+437,33,Female,28,98.24,2750.72,One year,Bank transfer,No
+438,31,Female,35,93.46,3271.1,Two year,Credit card,Yes
+439,29,Male,8,50.05,400.4,Month-to-month,Mailed check,No
+440,68,Male,16,52.58,841.28,Two year,Credit card,No
+441,40,Male,36,99.25,3573,One year,Electronic check,Yes
+442,32,Male,30,66.14,1984.2,Month-to-month,Electronic check,No
+443,45,Female,18,93.08,1675.44,Two year,Mailed check,Yes
+444,51,Female,2,34.8,69.6,Two year,Credit card,Yes
+445,19,Female,49,105.26,5157.74,Two year,Mailed check,No
+446,49,Male,4,91.09,364.36,One year,Credit card,Yes
+447,40,Female,7,110.69,774.83,One year,Credit card,Yes
+448,39,Male,39,33.24,1296.36,Two year,Bank transfer,Yes
+449,68,Female,13,79.3,1030.9,Two year,Bank transfer,No
+450,42,Male,31,79.91,2477.21,One year,Bank transfer,Yes
+451,39,Male,71,55.35,3929.85,Two year,Mailed check,No
+452,39,Female,63,65.85,4148.55,Two year,Bank transfer,Yes
+453,66,Female,56,23.8,1332.8,One year,Bank transfer,No
+454,69,Female,42,94.59,3972.78,Two year,Electronic check,No
+455,59,Female,61,74.93,4570.73,Two year,Credit card,Yes
+456,23,Male,42,25.77,1082.34,Two year,Credit card,No
+457,32,Female,56,88.08,4932.48,One year,Bank transfer,No
+458,60,Female,36,66.68,2400.48,Two year,Credit card,No
+459,54,Female,68,23.45,1594.6,One year,Electronic check,No
+460,50,Male,7,116.96,818.72,One year,Electronic check,Yes
+461,25,Male,54,114.91,6205.14,Month-to-month,Bank transfer,No
+462,61,Female,1,71.29,71.29,Month-to-month,Electronic check,No
+463,61,Male,44,29.37,1292.28,Two year,Credit card,No
+464,22,Female,45,95.46,4295.7,One year,Mailed check,No
+465,56,Male,47,69.19,3251.93,Month-to-month,Credit card,No
+466,21,Male,13,50.24,653.12,Two year,Mailed check,No
+467,23,Male,22,69.14,1521.08,Month-to-month,Bank transfer,Yes
+468,62,Male,21,72.24,1517.04,Month-to-month,Mailed check,Yes
+469,49,Female,9,76.27,686.43,One year,Electronic check,Yes
+470,69,Female,26,64.12,1667.12,One year,Credit card,No
+471,47,Female,9,80.58,725.22,Month-to-month,Mailed check,No
+472,64,Male,15,111.87,1678.05,Month-to-month,Credit card,No
+473,52,Female,10,56.23,562.3,One year,Bank transfer,No
+474,57,Female,42,92.57,3887.94,Two year,Bank transfer,No
+475,69,Female,24,109.45,2626.8,One year,Electronic check,No
+476,33,Male,49,65.6,3214.4,Month-to-month,Bank transfer,No
+477,30,Male,26,64.35,1673.1,Two year,Mailed check,No
+478,67,Male,37,80.21,2967.77,Month-to-month,Bank transfer,No
+479,59,Female,68,79.14,5381.52,Two year,Electronic check,No
+480,47,Female,50,100.66,5033,Month-to-month,Credit card,No
+481,36,Female,24,67.65,1623.6,Two year,Credit card,No
+482,34,Male,19,119.61,2272.59,Two year,Bank transfer,No
+483,36,Male,60,25.95,1557,Month-to-month,Mailed check,No
+484,45,Female,39,20.32,792.48,Two year,Electronic check,No
+485,43,Male,18,84.02,1512.36,One year,Mailed check,Yes
+486,54,Male,19,49.84,946.96,Month-to-month,Electronic check,No
+487,43,Male,36,44.04,1585.44,One year,Bank transfer,Yes
+488,40,Male,55,51.19,2815.45,Month-to-month,Electronic check,No
+489,26,Female,69,45.6,3146.4,Two year,Electronic check,No
+490,29,Male,47,23.08,1084.76,Two year,Bank transfer,No
+491,18,Male,49,117.15,5740.35,Two year,Mailed check,Yes
+492,18,Male,33,42.07,1388.31,Month-to-month,Bank transfer,No
+493,64,Male,21,93.4,1961.4,One year,Electronic check,No
+494,51,Female,22,96.26,2117.72,One year,Bank transfer,Yes
+495,49,Female,48,112.93,5420.64,Month-to-month,Electronic check,No
+496,65,Male,37,23.05,852.85,Month-to-month,Bank transfer,No
+497,42,Male,15,107.2,1608,One year,Credit card,No
+498,57,Male,35,72.72,2545.2,One year,Credit card,Yes
+499,62,Male,71,83.25,5910.75,One year,Bank transfer,No
+500,18,Male,32,84.45,2702.4,One year,Mailed check,No
+501,33,Male,11,101.98,1121.78,Month-to-month,Electronic check,No
+502,56,Female,10,53.34,533.4,Month-to-month,Credit card,No
+503,22,Male,57,93.31,5318.67,Two year,Mailed check,Yes
+504,39,Female,25,72.86,1821.5,One year,Electronic check,Yes
+505,46,Female,2,99.34,198.68,Two year,Credit card,Yes
+506,20,Male,64,119.05,7619.2,Month-to-month,Credit card,No
+507,29,Female,35,40.07,1402.45,Month-to-month,Bank transfer,Yes
+508,43,Female,7,119.46,836.22,Two year,Electronic check,Yes
+509,33,Female,18,28.98,521.64,One year,Mailed check,No
+510,68,Female,67,20.23,1355.41,One year,Mailed check,Yes
+511,54,Female,42,24.42,1025.64,One year,Mailed check,Yes
+512,39,Female,39,54.18,2113.02,One year,Electronic check,No
+513,46,Male,41,83.29,3414.89,Two year,Mailed check,Yes
+514,31,Female,24,26.9,645.6,Two year,Mailed check,No
+515,45,Female,60,20.57,1234.2,Month-to-month,Mailed check,No
+516,22,Female,46,113.71,5230.66,One year,Bank transfer,No
+517,64,Male,19,102.19,1941.61,One year,Bank transfer,No
+518,66,Female,68,100.92,6862.56,One year,Electronic check,No
+519,47,Male,42,108.44,4554.48,Two year,Electronic check,No
+520,63,Female,32,90,2880,One year,Mailed check,No
+521,69,Male,39,30.44,1187.16,Two year,Bank transfer,No
+522,22,Male,36,59.91,2156.76,One year,Credit card,No
+523,29,Female,36,92.31,3323.16,One year,Credit card,No
+524,33,Female,3,48.03,144.09,Month-to-month,Mailed check,No
+525,43,Male,8,88.74,709.92,One year,Mailed check,Yes
+526,43,Female,70,22.45,1571.5,One year,Bank transfer,Yes
+527,65,Male,41,50.61,2075.01,Month-to-month,Bank transfer,Yes
+528,38,Male,68,74.91,5093.88,Two year,Bank transfer,No
+529,56,Male,13,83.21,1081.73,Two year,Electronic check,No
+530,53,Male,49,77.7,3807.3,One year,Electronic check,No
+531,50,Male,60,89.78,5386.8,Two year,Mailed check,No
+532,47,Female,2,20.61,41.22,One year,Electronic check,No
+533,54,Male,60,30.09,1805.4,Month-to-month,Bank transfer,Yes
+534,40,Male,5,106.89,534.45,Month-to-month,Bank transfer,Yes
+535,27,Female,44,88.17,3879.48,One year,Electronic check,No
+536,22,Male,27,31.29,844.83,Month-to-month,Credit card,No
+537,53,Female,32,104.21,3334.72,Month-to-month,Mailed check,No
+538,51,Female,21,44.22,928.62,One year,Credit card,No
+539,69,Female,8,67.83,542.64,One year,Mailed check,Yes
+540,48,Male,50,34.52,1726,Month-to-month,Credit card,No
+541,27,Male,67,91.01,6097.67,Two year,Electronic check,No
+542,36,Male,44,86.69,3814.36,Two year,Mailed check,Yes
+543,49,Female,58,41.11,2384.38,One year,Mailed check,No
+544,18,Male,3,106.34,319.02,One year,Mailed check,No
+545,22,Female,70,60.13,4209.1,Two year,Bank transfer,No
+546,62,Male,2,49.25,98.5,Month-to-month,Bank transfer,No
+547,21,Female,44,35.23,1550.12,Two year,Credit card,No
+548,33,Male,2,46.62,93.24,Two year,Electronic check,Yes
+549,41,Male,35,22.2,777,Two year,Bank transfer,No
+550,33,Male,30,78.33,2349.9,Two year,Mailed check,No
+551,19,Female,8,104.22,833.76,One year,Bank transfer,Yes
+552,66,Female,22,74.9,1647.8,One year,Electronic check,Yes
+553,45,Male,44,41.93,1844.92,Month-to-month,Bank transfer,No
+554,49,Male,58,23.37,1355.46,Month-to-month,Mailed check,No
+555,44,Female,36,41.46,1492.56,Month-to-month,Credit card,Yes
+556,37,Female,69,61.61,4251.09,Month-to-month,Mailed check,No
+557,41,Female,31,95.96,2974.76,Two year,Electronic check,No
+558,29,Male,47,38.78,1822.66,One year,Credit card,Yes
+559,67,Female,55,91.98,5058.9,One year,Bank transfer,Yes
+560,52,Male,62,106.69,6614.78,Month-to-month,Bank transfer,No
+561,50,Female,30,65.39,1961.7,Month-to-month,Bank transfer,Yes
+562,50,Male,55,102.14,5617.7,Two year,Credit card,No
+563,68,Female,16,75.47,1207.52,Two year,Mailed check,Yes
+564,60,Female,12,83.71,1004.52,Month-to-month,Credit card,No
+565,54,Female,17,72.63,1234.71,One year,Credit card,No
+566,29,Female,16,66.32,1061.12,One year,Electronic check,No
+567,20,Female,12,43.47,521.64,One year,Credit card,No
+568,18,Male,8,50.32,402.56,Month-to-month,Bank transfer,No
+569,50,Female,3,49,147,One year,Mailed check,No
+570,57,Female,16,76.33,1221.28,Two year,Mailed check,No
+571,27,Female,30,32,960,Two year,Mailed check,Yes
+572,60,Male,23,111.68,2568.64,Month-to-month,Bank transfer,No
+573,61,Female,5,92.07,460.35,Two year,Bank transfer,Yes
+574,46,Male,65,60.14,3909.1,Month-to-month,Bank transfer,No
+575,30,Female,30,35.86,1075.8,One year,Bank transfer,No
+576,29,Female,21,108.2,2272.2,One year,Bank transfer,No
+577,48,Male,70,102.38,7166.6,One year,Credit card,Yes
+578,63,Female,22,92.17,2027.74,Two year,Bank transfer,No
+579,19,Male,32,47.15,1508.8,Month-to-month,Bank transfer,No
+580,68,Male,33,60.24,1987.92,One year,Bank transfer,No
+581,67,Female,16,30.27,484.32,Month-to-month,Bank transfer,No
+582,52,Male,38,38.9,1478.2,One year,Mailed check,Yes
+583,40,Female,14,98.3,1376.2,Two year,Bank transfer,No
+584,34,Female,36,91.5,3294,Two year,Credit card,No
+585,43,Male,23,79.35,1825.05,Month-to-month,Credit card,No
+586,25,Male,66,109.57,7231.62,Two year,Credit card,No
+587,46,Male,2,78.33,156.66,Two year,Electronic check,Yes
+588,43,Male,65,66.7,4335.5,Month-to-month,Mailed check,Yes
+589,27,Female,67,54.04,3620.68,One year,Bank transfer,No
+590,43,Female,52,114.04,5930.08,Two year,Electronic check,Yes
+591,51,Male,62,28.27,1752.74,Month-to-month,Bank transfer,No
+592,68,Female,23,113.09,2601.07,Two year,Electronic check,No
+593,58,Female,26,102.67,2669.42,Two year,Electronic check,Yes
+594,24,Female,68,32.99,2243.32,Two year,Credit card,No
+595,21,Female,55,76.5,4207.5,Two year,Credit card,Yes
+596,67,Male,6,106.65,639.9,Month-to-month,Electronic check,No
+597,62,Male,35,77.18,2701.3,Month-to-month,Credit card,Yes
+598,28,Female,22,110.72,2435.84,Month-to-month,Electronic check,Yes
+599,46,Male,43,114.3,4914.9,Two year,Mailed check,No
+600,53,Male,15,62.24,933.6,Two year,Credit card,No
+601,42,Male,60,57.73,3463.8,Two year,Credit card,No
+602,38,Female,12,113.63,1363.56,Month-to-month,Credit card,No
+603,53,Female,49,87.51,4287.99,Two year,Mailed check,No
+604,27,Female,42,31.6,1327.2,One year,Electronic check,No
+605,54,Male,38,24.23,920.74,Two year,Bank transfer,No
+606,26,Female,45,76.46,3440.7,One year,Credit card,No
+607,41,Female,35,113.02,3955.7,Two year,Electronic check,No
+608,52,Male,30,104.42,3132.6,Month-to-month,Mailed check,No
+609,66,Female,30,87.58,2627.4,Two year,Bank transfer,No
+610,52,Female,6,33.91,203.46,One year,Credit card,No
+611,65,Male,67,45.42,3043.14,One year,Mailed check,No
+612,53,Male,7,107.55,752.85,Two year,Mailed check,No
+613,35,Male,52,38.28,1990.56,One year,Bank transfer,No
+614,66,Female,14,47.84,669.76,One year,Electronic check,Yes
+615,56,Female,15,32.96,494.4,Month-to-month,Credit card,No
+616,49,Female,21,87.61,1839.81,Two year,Credit card,Yes
+617,41,Male,35,114.4,4004,Two year,Electronic check,No
+618,40,Male,66,46.9,3095.4,Two year,Electronic check,Yes
+619,49,Female,2,67.54,135.08,One year,Electronic check,No
+620,54,Female,35,83.43,2920.05,Two year,Bank transfer,Yes
+621,29,Male,20,119.95,2399,Two year,Bank transfer,Yes
+622,66,Male,10,30.48,304.8,Month-to-month,Credit card,No
+623,30,Male,25,69.86,1746.5,Month-to-month,Bank transfer,No
+624,40,Male,66,58.51,3861.66,Month-to-month,Mailed check,Yes
+625,42,Female,25,106.58,2664.5,One year,Credit card,No
+626,52,Male,54,67.6,3650.4,Two year,Bank transfer,No
+627,58,Female,33,31.1,1026.3,Month-to-month,Electronic check,Yes
+628,47,Female,36,83.44,3003.84,Month-to-month,Mailed check,Yes
+629,34,Female,14,97.08,1359.12,Month-to-month,Electronic check,No
+630,66,Male,65,20.29,1318.85,Two year,Credit card,No
+631,37,Male,54,105.9,5718.6,Two year,Electronic check,Yes
+632,65,Male,52,38.6,2007.2,Two year,Bank transfer,No
+633,42,Male,3,75.21,225.63,One year,Bank transfer,No
+634,39,Female,41,61.58,2524.78,One year,Credit card,No
+635,30,Male,6,91.97,551.82,Month-to-month,Electronic check,No
+636,36,Male,25,57.12,1428,Two year,Credit card,No
+637,66,Female,13,106.98,1390.74,Month-to-month,Electronic check,No
+638,53,Male,8,93.05,744.4,Two year,Mailed check,No
+639,29,Female,21,84.77,1780.17,Two year,Bank transfer,No
+640,58,Female,68,99.62,6774.16,Two year,Credit card,No
+641,36,Female,25,95.4,2385,One year,Mailed check,No
+642,29,Female,68,23.59,1604.12,One year,Mailed check,Yes
+643,26,Female,45,59.47,2676.15,Two year,Credit card,No
+644,24,Female,60,113.08,6784.8,Month-to-month,Credit card,No
+645,45,Female,12,32.57,390.84,Two year,Mailed check,No
+646,31,Female,32,93.71,2998.72,Two year,Electronic check,No
+647,48,Male,13,117.46,1526.98,Month-to-month,Mailed check,No
+648,69,Male,31,25.22,781.82,Two year,Credit card,Yes
+649,36,Male,20,88.22,1764.4,Month-to-month,Mailed check,No
+650,64,Male,18,66.82,1202.76,One year,Electronic check,No
+651,33,Female,60,77.92,4675.2,One year,Bank transfer,Yes
+652,22,Male,63,28.53,1797.39,Month-to-month,Bank transfer,Yes
+653,52,Female,6,24.3,145.8,One year,Mailed check,No
+654,29,Male,32,86.69,2774.08,One year,Electronic check,Yes
+655,42,Male,43,102.33,4400.19,Month-to-month,Bank transfer,Yes
+656,69,Male,2,98.2,196.4,One year,Mailed check,No
+657,38,Female,60,74.38,4462.8,Two year,Mailed check,No
+658,53,Male,23,29.99,689.77,Two year,Electronic check,No
+659,40,Female,31,88.8,2752.8,Month-to-month,Credit card,No
+660,33,Female,5,44.19,220.95,One year,Mailed check,Yes
+661,56,Male,34,111.11,3777.74,Two year,Credit card,No
+662,62,Male,10,103.83,1038.3,Two year,Credit card,No
+663,59,Male,2,90.94,181.88,One year,Bank transfer,No
+664,56,Female,11,114.88,1263.68,One year,Credit card,No
+665,31,Male,50,23.14,1157,Two year,Electronic check,No
+666,48,Female,31,93.62,2902.22,Two year,Bank transfer,No
+667,22,Female,56,53.02,2969.12,Month-to-month,Bank transfer,No
+668,52,Male,9,110.61,995.49,Month-to-month,Bank transfer,No
+669,40,Male,21,46.67,980.07,Two year,Mailed check,No
+670,46,Female,28,92.49,2589.72,Month-to-month,Mailed check,No
+671,60,Female,62,107.76,6681.12,Two year,Credit card,No
+672,28,Female,7,24.17,169.19,Two year,Bank transfer,No
+673,35,Male,16,59.76,956.16,Month-to-month,Bank transfer,No
+674,64,Female,4,96.23,384.92,Month-to-month,Electronic check,No
+675,29,Male,4,65.49,261.96,One year,Credit card,No
+676,26,Female,40,46.73,1869.2,One year,Electronic check,No
+677,27,Female,17,41.98,713.66,One year,Credit card,No
+678,61,Male,52,33.15,1723.8,Two year,Credit card,No
+679,34,Female,52,105.71,5496.92,Month-to-month,Mailed check,No
+680,55,Male,36,77.54,2791.44,Two year,Mailed check,No
+681,24,Male,38,27.64,1050.32,Month-to-month,Electronic check,No
+682,63,Female,50,58.26,2913,Two year,Credit card,No
+683,30,Male,63,56.77,3576.51,One year,Bank transfer,No
+684,57,Male,63,38.17,2404.71,One year,Mailed check,No
+685,59,Female,62,63.55,3940.1,One year,Bank transfer,Yes
+686,26,Male,7,53.21,372.47,Two year,Electronic check,No
+687,67,Male,27,54.18,1462.86,Month-to-month,Mailed check,No
+688,44,Male,14,93.9,1314.6,Month-to-month,Mailed check,No
+689,19,Female,71,42.33,3005.43,One year,Credit card,No
+690,22,Male,5,84.19,420.95,One year,Electronic check,No
+691,46,Female,55,77.06,4238.3,One year,Credit card,No
+692,54,Female,2,76.81,153.62,One year,Mailed check,No
+693,55,Male,62,86.3,5350.6,Month-to-month,Electronic check,No
+694,36,Male,21,74.84,1571.64,Two year,Mailed check,No
+695,25,Male,21,107.93,2266.53,Two year,Electronic check,Yes
+696,65,Female,10,87.56,875.6,Two year,Mailed check,No
+697,62,Male,58,74.7,4332.6,Two year,Bank transfer,No
+698,18,Male,39,102.98,4016.22,One year,Bank transfer,No
+699,39,Male,5,80.61,403.05,One year,Credit card,No
+700,69,Male,65,49.11,3192.15,One year,Bank transfer,No
+701,34,Male,13,40.71,529.23,Two year,Mailed check,Yes
+702,24,Female,53,35.23,1867.19,One year,Mailed check,No
+703,42,Female,45,109.95,4947.75,One year,Bank transfer,Yes
+704,62,Male,32,91.01,2912.32,Month-to-month,Credit card,No
+705,21,Male,36,113.74,4094.64,Month-to-month,Bank transfer,No
+706,53,Male,60,80.33,4819.8,One year,Electronic check,No
+707,23,Male,11,67.34,740.74,Month-to-month,Electronic check,No
+708,48,Female,63,25.97,1636.11,Month-to-month,Electronic check,Yes
+709,36,Male,21,87.16,1830.36,One year,Bank transfer,Yes
+710,61,Female,52,78.22,4067.44,One year,Bank transfer,No
+711,56,Female,55,119.02,6546.1,One year,Bank transfer,Yes
+712,44,Male,26,43.92,1141.92,One year,Electronic check,No
+713,27,Female,68,73.07,4968.76,Two year,Credit card,Yes
+714,43,Female,34,85.1,2893.4,Two year,Mailed check,No
+715,36,Female,52,84.46,4391.92,One year,Bank transfer,No
+716,56,Female,52,76.13,3958.76,Month-to-month,Credit card,Yes
+717,20,Male,29,97.69,2833.01,One year,Mailed check,No
+718,62,Male,38,40.5,1539,One year,Mailed check,No
+719,30,Female,42,92.56,3887.52,Month-to-month,Mailed check,Yes
+720,67,Male,21,81.97,1721.37,Two year,Credit card,No
+721,45,Male,42,109.61,4603.62,One year,Credit card,No
+722,37,Male,13,104.72,1361.36,One year,Electronic check,No
+723,45,Male,64,51.51,3296.64,Two year,Credit card,Yes
+724,25,Male,17,47.62,809.54,Two year,Credit card,No
+725,58,Female,9,118.17,1063.53,Month-to-month,Credit card,Yes
+726,56,Male,41,72.73,2981.93,Two year,Mailed check,Yes
+727,18,Male,1,110.64,110.64,Two year,Bank transfer,No
+728,20,Male,2,36.39,72.78,Two year,Electronic check,No
+729,30,Male,60,84.28,5056.8,Month-to-month,Bank transfer,No
+730,45,Female,48,100.99,4847.52,Two year,Bank transfer,No
+731,66,Female,29,114.74,3327.46,Two year,Credit card,Yes
+732,42,Female,10,53.73,537.3,Month-to-month,Electronic check,No
+733,50,Female,58,92.5,5365,Two year,Bank transfer,Yes
+734,55,Male,60,73.88,4432.8,Two year,Bank transfer,Yes
+735,23,Female,21,26.06,547.26,Month-to-month,Electronic check,No
+736,61,Male,28,89,2492,One year,Credit card,No
+737,62,Male,34,89.01,3026.34,Month-to-month,Bank transfer,No
+738,49,Male,8,113.06,904.48,Two year,Mailed check,Yes
+739,62,Male,59,69.73,4114.07,Two year,Bank transfer,No
+740,64,Male,49,43.03,2108.47,Two year,Mailed check,No
+741,38,Female,17,24.46,415.82,Month-to-month,Credit card,Yes
+742,33,Female,60,61.56,3693.6,Two year,Bank transfer,No
+743,38,Female,45,50.19,2258.55,Two year,Electronic check,Yes
+744,28,Female,69,96.11,6631.59,Month-to-month,Electronic check,No
+745,54,Male,32,55.43,1773.76,One year,Bank transfer,No
+746,53,Female,44,114.91,5056.04,One year,Credit card,Yes
+747,52,Male,65,116.23,7554.95,Two year,Credit card,No
+748,36,Female,8,82.09,656.72,Month-to-month,Electronic check,No
+749,37,Male,43,112.87,4853.41,Two year,Bank transfer,Yes
+750,35,Male,1,96.09,96.09,Month-to-month,Credit card,No
+751,64,Female,51,74.69,3809.19,Month-to-month,Electronic check,No
+752,58,Male,24,38.03,912.72,One year,Mailed check,Yes
+753,66,Male,24,65.86,1580.64,One year,Bank transfer,No
+754,31,Female,17,76.09,1293.53,Month-to-month,Mailed check,No
+755,32,Male,5,106.4,532,Two year,Mailed check,No
+756,48,Female,20,68.13,1362.6,One year,Credit card,No
+757,18,Female,21,109.77,2305.17,Two year,Credit card,No
+758,20,Female,58,87.43,5070.94,One year,Credit card,No
+759,33,Male,31,33.7,1044.7,One year,Bank transfer,No
+760,40,Male,11,119.5,1314.5,Two year,Mailed check,No
+761,28,Male,52,72.72,3781.44,One year,Bank transfer,No
+762,29,Female,15,59.19,887.85,One year,Credit card,No
+763,27,Male,7,85.91,601.37,Two year,Mailed check,Yes
+764,49,Female,28,30.89,864.92,One year,Bank transfer,No
+765,33,Female,51,83.65,4266.15,One year,Bank transfer,No
+766,25,Male,58,69.82,4049.56,One year,Electronic check,Yes
+767,55,Female,5,60.67,303.35,Two year,Bank transfer,Yes
+768,29,Male,5,115.3,576.5,Month-to-month,Credit card,No
+769,41,Male,8,72.25,578,Two year,Bank transfer,No
+770,45,Male,64,41.91,2682.24,Month-to-month,Mailed check,No
+771,25,Male,10,65.9,659,One year,Bank transfer,No
+772,45,Male,38,111.94,4253.72,Month-to-month,Electronic check,No
+773,53,Female,8,37.61,300.88,Two year,Mailed check,No
+774,43,Female,25,41.4,1035,Two year,Mailed check,Yes
+775,25,Female,66,21.3,1405.8,One year,Electronic check,Yes
+776,67,Male,50,21.42,1071,Month-to-month,Credit card,No
+777,45,Male,67,102.94,6896.98,One year,Mailed check,No
+778,45,Male,49,93.21,4567.29,One year,Credit card,Yes
+779,54,Female,36,55.5,1998,Two year,Mailed check,No
+780,58,Male,68,89.83,6108.44,Month-to-month,Mailed check,Yes
+781,53,Female,41,59.52,2440.32,Month-to-month,Credit card,No
+782,44,Female,62,115.29,7147.98,Month-to-month,Mailed check,No
+783,34,Male,10,116.71,1167.1,Month-to-month,Credit card,No
+784,26,Male,21,59.28,1244.88,One year,Electronic check,No
+785,50,Female,36,105.42,3795.12,One year,Credit card,Yes
+786,37,Male,12,97.31,1167.72,Two year,Electronic check,No
+787,30,Female,2,51,102,One year,Mailed check,No
+788,45,Male,13,43.2,561.6,One year,Credit card,No
+789,65,Male,53,65.82,3488.46,Two year,Mailed check,No
+790,46,Female,32,98.13,3140.16,Two year,Credit card,No
+791,30,Male,16,116.02,1856.32,Two year,Electronic check,No
+792,63,Female,32,96.36,3083.52,One year,Electronic check,No
+793,52,Male,32,105.52,3376.64,One year,Credit card,Yes
+794,23,Female,11,80.31,883.41,Two year,Electronic check,Yes
+795,35,Female,10,103.54,1035.4,Two year,Mailed check,No
+796,68,Male,15,98.44,1476.6,Two year,Mailed check,No
+797,22,Female,17,57.7,980.9,One year,Bank transfer,No
+798,64,Male,40,75.2,3008,One year,Electronic check,Yes
+799,42,Male,18,100.48,1808.64,Month-to-month,Mailed check,No
+800,19,Male,55,24.61,1353.55,One year,Credit card,No
+801,27,Female,25,100.81,2520.25,One year,Electronic check,No
+802,47,Female,59,37.79,2229.61,One year,Mailed check,No
+803,67,Male,22,71.47,1572.34,Two year,Electronic check,No
+804,62,Male,30,100.83,3024.9,One year,Credit card,No
+805,22,Female,44,45.38,1996.72,Two year,Mailed check,No
+806,50,Male,32,44.58,1426.56,Month-to-month,Bank transfer,No
+807,18,Male,51,60.28,3074.28,Month-to-month,Bank transfer,No
+808,35,Female,46,109.46,5035.16,Two year,Electronic check,No
+809,49,Male,21,20.04,420.84,Two year,Credit card,No
+810,64,Female,32,110.14,3524.48,Two year,Mailed check,Yes
+811,66,Male,39,35.38,1379.82,One year,Credit card,Yes
+812,28,Female,12,119.01,1428.12,Month-to-month,Mailed check,No
+813,38,Male,47,115.48,5427.56,Two year,Electronic check,No
+814,43,Male,18,69.47,1250.46,One year,Mailed check,No
+815,42,Female,21,71.27,1496.67,Month-to-month,Credit card,Yes
+816,39,Male,13,68.15,885.95,One year,Credit card,No
+817,44,Female,21,83.54,1754.34,Month-to-month,Electronic check,No
+818,66,Male,8,29.07,232.56,One year,Credit card,Yes
+819,30,Female,46,23.26,1069.96,Month-to-month,Mailed check,No
+820,50,Female,7,25.77,180.39,Month-to-month,Electronic check,Yes
+821,51,Female,23,64.44,1482.12,One year,Mailed check,No
+822,58,Female,22,47.55,1046.1,Two year,Credit card,No
+823,52,Male,22,82.2,1808.4,Month-to-month,Electronic check,Yes
+824,18,Male,29,119.24,3457.96,Two year,Mailed check,No
+825,38,Female,13,58.63,762.19,One year,Credit card,No
+826,65,Female,2,77.38,154.76,Two year,Credit card,No
+827,23,Female,29,61.56,1785.24,Two year,Bank transfer,Yes
+828,45,Male,52,104.73,5445.96,Two year,Credit card,Yes
+829,34,Male,27,110.22,2975.94,Two year,Mailed check,Yes
+830,22,Male,50,107.74,5387,Two year,Electronic check,No
+831,48,Male,23,117.44,2701.12,Month-to-month,Bank transfer,No
+832,22,Female,44,22.75,1001,Month-to-month,Credit card,No
+833,55,Female,22,103.98,2287.56,Month-to-month,Credit card,No
+834,20,Female,43,95.18,4092.74,One year,Credit card,No
+835,40,Male,37,42.87,1586.19,Two year,Mailed check,No
+836,54,Male,61,115.63,7053.43,Month-to-month,Bank transfer,No
+837,54,Male,56,34.82,1949.92,One year,Mailed check,Yes
+838,27,Female,3,87.95,263.85,Month-to-month,Bank transfer,No
+839,27,Female,63,42.49,2676.87,Month-to-month,Electronic check,Yes
+840,36,Male,19,63.14,1199.66,Two year,Mailed check,Yes
+841,34,Female,23,91.92,2114.16,One year,Mailed check,No
+842,38,Male,29,76.33,2213.57,Two year,Electronic check,No
+843,31,Male,30,62.75,1882.5,Two year,Bank transfer,Yes
+844,26,Female,39,52.63,2052.57,Month-to-month,Credit card,No
+845,63,Male,25,103.97,2599.25,Two year,Electronic check,No
+846,18,Female,8,34.38,275.04,One year,Credit card,No
+847,68,Male,58,63.01,3654.58,Two year,Credit card,Yes
+848,62,Female,16,110.38,1766.08,Two year,Electronic check,Yes
+849,30,Female,1,104.58,104.58,Two year,Bank transfer,No
+850,21,Female,5,60.09,300.45,Month-to-month,Credit card,No
+851,18,Male,3,96.31,288.93,One year,Electronic check,No
+852,66,Male,65,102.32,6650.8,Month-to-month,Mailed check,No
+853,57,Female,4,108.89,435.56,Month-to-month,Mailed check,Yes
+854,49,Female,64,74.45,4764.8,Month-to-month,Mailed check,Yes
+855,51,Male,10,40.45,404.5,Month-to-month,Electronic check,No
+856,45,Male,21,45.53,956.13,Month-to-month,Mailed check,Yes
+857,48,Male,46,49.57,2280.22,One year,Credit card,No
+858,25,Female,27,79.38,2143.26,Two year,Mailed check,No
+859,56,Male,66,23.28,1536.48,Month-to-month,Mailed check,Yes
+860,43,Male,41,83.6,3427.6,Month-to-month,Credit card,Yes
+861,51,Female,13,56.44,733.72,One year,Mailed check,No
+862,20,Male,9,49.52,445.68,One year,Credit card,Yes
+863,67,Male,36,107.95,3886.2,Two year,Mailed check,Yes
+864,29,Male,58,66,3828,One year,Credit card,No
+865,18,Female,54,29.51,1593.54,Two year,Mailed check,No
+866,61,Female,12,102.67,1232.04,Month-to-month,Credit card,Yes
+867,22,Female,14,24.76,346.64,Month-to-month,Electronic check,No
+868,47,Female,34,92.67,3150.78,Two year,Credit card,No
+869,47,Female,53,97.39,5161.67,One year,Mailed check,No
+870,34,Female,20,55.26,1105.2,Two year,Mailed check,No
+871,65,Female,16,102.48,1639.68,One year,Bank transfer,No
+872,64,Male,70,71.57,5009.9,Month-to-month,Credit card,No
+873,40,Male,56,66.33,3714.48,One year,Electronic check,Yes
+874,32,Female,58,24.54,1423.32,Two year,Credit card,Yes
+875,54,Male,4,49,196,Two year,Credit card,No
+876,38,Male,4,113.1,452.4,Month-to-month,Electronic check,No
+877,31,Female,20,59.18,1183.6,One year,Credit card,Yes
+878,19,Male,10,74.67,746.7,One year,Electronic check,No
+879,28,Male,24,73.2,1756.8,One year,Electronic check,No
+880,68,Male,26,79.04,2055.04,Month-to-month,Credit card,No
+881,56,Male,37,26.13,966.81,One year,Credit card,No
+882,55,Male,54,56.22,3035.88,Two year,Mailed check,No
+883,51,Female,21,92.31,1938.51,One year,Mailed check,Yes
+884,55,Female,38,40.06,1522.28,Month-to-month,Bank transfer,Yes
+885,67,Female,46,40.36,1856.56,One year,Bank transfer,No
+886,51,Male,4,21.01,84.04,One year,Credit card,Yes
+887,35,Female,60,63.75,3825,Two year,Electronic check,No
+888,47,Male,57,108.27,6171.39,One year,Bank transfer,No
+889,32,Male,45,25.19,1133.55,Two year,Credit card,No
+890,44,Male,20,39.11,782.2,Two year,Bank transfer,Yes
+891,68,Male,17,51.01,867.17,Month-to-month,Electronic check,Yes
+892,51,Female,71,93.17,6615.07,Two year,Credit card,No
+893,69,Female,4,84.06,336.24,Two year,Electronic check,No
+894,55,Male,14,61.59,862.26,Month-to-month,Credit card,No
+895,50,Female,3,95.91,287.73,Two year,Bank transfer,No
+896,41,Male,58,80.96,4695.68,Month-to-month,Mailed check,No
+897,32,Female,55,109.6,6028,One year,Bank transfer,No
+898,47,Female,4,101.8,407.2,Month-to-month,Bank transfer,Yes
+899,59,Male,24,45.28,1086.72,Two year,Mailed check,Yes
+900,68,Female,34,47.14,1602.76,Month-to-month,Mailed check,No
+901,34,Male,30,32.54,976.2,Two year,Credit card,No
+902,22,Female,19,53.7,1020.3,One year,Credit card,No
+903,46,Male,31,119.95,3718.45,Month-to-month,Electronic check,No
+904,21,Male,60,60.58,3634.8,One year,Electronic check,No
+905,27,Female,60,42.05,2523,Two year,Bank transfer,No
+906,34,Female,19,96.25,1828.75,Two year,Mailed check,No
+907,27,Male,49,74.25,3638.25,One year,Electronic check,No
+908,34,Female,63,34.96,2202.48,Month-to-month,Bank transfer,No
+909,37,Female,22,58.07,1277.54,Month-to-month,Mailed check,No
+910,41,Male,24,61.45,1474.8,Two year,Credit card,No
+911,22,Male,30,95.38,2861.4,One year,Bank transfer,Yes
+912,51,Female,58,22.07,1280.06,One year,Credit card,Yes
+913,23,Male,31,46.9,1453.9,Month-to-month,Electronic check,No
+914,19,Male,64,71.76,4592.64,Month-to-month,Electronic check,No
+915,30,Male,19,46.88,890.72,Month-to-month,Mailed check,No
+916,60,Female,48,82.84,3976.32,One year,Bank transfer,No
+917,60,Female,45,68.19,3068.55,Month-to-month,Credit card,No
+918,65,Male,55,56.17,3089.35,Month-to-month,Mailed check,No
+919,28,Female,55,114.92,6320.6,Two year,Electronic check,No
+920,68,Male,18,83.22,1497.96,Month-to-month,Electronic check,No
+921,64,Female,63,32.99,2078.37,Month-to-month,Bank transfer,Yes
+922,40,Male,47,76.01,3572.47,One year,Credit card,No
+923,33,Male,57,98.07,5589.99,One year,Bank transfer,No
+924,48,Female,45,90.85,4088.25,Two year,Credit card,No
+925,28,Male,33,37.21,1227.93,Month-to-month,Credit card,No
+926,33,Female,17,117.24,1993.08,Two year,Bank transfer,No
+927,25,Female,70,64.88,4541.6,One year,Mailed check,Yes
+928,21,Male,4,35.9,143.6,Two year,Bank transfer,No
+929,57,Male,20,38.02,760.4,One year,Bank transfer,No
+930,21,Female,47,29.82,1401.54,Two year,Electronic check,No
+931,42,Male,15,100.35,1505.25,Two year,Electronic check,Yes
+932,20,Male,70,32.2,2254,Month-to-month,Bank transfer,Yes
+933,49,Male,47,32.51,1527.97,Two year,Bank transfer,Yes
+934,20,Male,9,105.05,945.45,Month-to-month,Electronic check,Yes
+935,44,Male,16,54.46,871.36,Month-to-month,Credit card,Yes
+936,46,Female,69,23.09,1593.21,Month-to-month,Bank transfer,No
+937,49,Female,61,25.19,1536.59,Month-to-month,Mailed check,Yes
+938,67,Male,10,34.22,342.2,Two year,Mailed check,Yes
+939,68,Male,50,41.34,2067,One year,Mailed check,No
+940,36,Male,3,86.51,259.53,One year,Bank transfer,Yes
+941,38,Female,70,35.73,2501.1,One year,Credit card,Yes
+942,22,Male,51,31.89,1626.39,Two year,Credit card,No
+943,35,Female,19,96.47,1832.93,Month-to-month,Electronic check,Yes
+944,45,Female,42,87.11,3658.62,One year,Bank transfer,No
+945,59,Female,35,63.53,2223.55,Two year,Credit card,Yes
+946,39,Male,46,74.93,3446.78,Month-to-month,Bank transfer,No
+947,38,Female,26,51.2,1331.2,One year,Electronic check,No
+948,23,Male,69,68.25,4709.25,Month-to-month,Electronic check,No
+949,18,Female,64,70.67,4522.88,One year,Electronic check,No
+950,22,Male,37,58.72,2172.64,One year,Mailed check,No
+951,58,Female,49,110.66,5422.34,One year,Bank transfer,No
+952,29,Male,21,21.61,453.81,Month-to-month,Electronic check,Yes
+953,43,Female,64,98.22,6286.08,Two year,Bank transfer,No
+954,63,Male,5,32.44,162.2,Month-to-month,Mailed check,No
+955,51,Male,70,99.75,6982.5,One year,Mailed check,No
+956,66,Male,4,81.59,326.36,Month-to-month,Electronic check,Yes
+957,31,Male,39,104.33,4068.87,Two year,Electronic check,No
+958,43,Female,35,29.75,1041.25,Month-to-month,Credit card,No
+959,62,Female,1,75.9,75.9,Two year,Bank transfer,Yes
+960,44,Male,24,70.11,1682.64,Two year,Electronic check,No
+961,26,Female,57,90.62,5165.34,Month-to-month,Credit card,Yes
+962,43,Male,70,73.43,5140.1,One year,Bank transfer,No
+963,64,Male,41,74.07,3036.87,Two year,Electronic check,Yes
+964,39,Female,54,62.96,3399.84,Month-to-month,Credit card,No
+965,64,Male,46,50.88,2340.48,Two year,Credit card,No
+966,47,Male,60,68.23,4093.8,One year,Bank transfer,No
+967,60,Female,60,31.85,1911,Month-to-month,Credit card,No
+968,65,Male,57,116.15,6620.55,Month-to-month,Bank transfer,No
+969,34,Male,31,91.44,2834.64,Month-to-month,Bank transfer,Yes
+970,43,Male,24,115.25,2766,One year,Bank transfer,No
+971,53,Male,36,42.67,1536.12,Two year,Mailed check,Yes
+972,18,Female,30,107.93,3237.9,Month-to-month,Credit card,No
+973,25,Female,24,100.88,2421.12,Two year,Bank transfer,Yes
+974,66,Female,30,87.72,2631.6,Two year,Electronic check,No
+975,52,Male,7,82.5,577.5,One year,Mailed check,No
+976,69,Male,35,51.65,1807.75,Month-to-month,Mailed check,No
+977,32,Female,55,101.64,5590.2,Two year,Credit card,No
+978,64,Male,14,70.15,982.1,Month-to-month,Bank transfer,Yes
+979,39,Male,10,27.09,270.9,Month-to-month,Credit card,No
+980,31,Male,16,51.29,820.64,One year,Mailed check,No
+981,43,Male,54,113.53,6130.62,Month-to-month,Bank transfer,Yes
+982,45,Female,70,105.07,7354.9,Month-to-month,Electronic check,No
+983,40,Female,44,118.19,5200.36,Two year,Bank transfer,No
+984,31,Female,45,82.8,3726,One year,Mailed check,No
+985,41,Male,56,44.75,2506,Month-to-month,Electronic check,No
+986,19,Female,57,36.28,2067.96,Two year,Bank transfer,No
+987,62,Female,21,38.69,812.49,One year,Electronic check,No
+988,43,Male,68,21.98,1494.64,One year,Electronic check,Yes
+989,31,Male,50,59.07,2953.5,Two year,Mailed check,No
+990,68,Female,33,39.14,1291.62,Two year,Electronic check,No
+991,24,Female,7,61.17,428.19,Two year,Credit card,Yes
+992,20,Female,70,113.5,7945,Two year,Mailed check,No
+993,64,Female,15,63.05,945.75,Two year,Credit card,No
+994,40,Male,32,107.8,3449.6,Month-to-month,Electronic check,No
+995,63,Female,20,80.55,1611,Month-to-month,Credit card,No
+996,60,Female,15,44.71,670.65,One year,Bank transfer,Yes
+997,64,Male,48,55.59,2668.32,Month-to-month,Electronic check,No
+998,62,Female,71,28.39,2015.69,Month-to-month,Bank transfer,Yes
+999,35,Male,21,53.35,1120.35,Month-to-month,Credit card,No
+1000,55,Male,42,87.75,3685.5,Two year,Bank transfer,No
